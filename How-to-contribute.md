@@ -4,7 +4,7 @@ You can add content, change recipes, change custom textures, add new multiblocks
 To contribute, first off all you will need Visual Studio Code. You can add the ProbeJS extension to help.
 Once you have Visual Studio Code opened, from the home page press **Clone Git Repository**.
 Select the Clone from GitHub option from the menu that appears.
-Search for `trulyno/star-technology`.
+Search for `<your github name>/star-technology`.
 Select the repository then select a folder for the repository contents to be copied. The files will be downloaded in that folder.
 Now install an instance of Star Technology to be as your dev instance. In it you can modify it in any way you see fit by editing scripts in the kubejs folder.
 Once you finished adding content, copy the files you modified into the folder that you downloaded the repository.
