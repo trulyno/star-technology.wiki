@@ -7,6 +7,6 @@ trulyno/truly. They are the creator, lead dev, and admin of the project, while a
 ## Why should I play StarTechnology over any other pack?
 StarTechnology is primarily unique with its variety of custom multiblocks! It is also one of the largest GT-focused packs on CurseForge as of writing, and continues to grow a passionate playerbase with a variety of challenge runs for the particularly masochistic!
 ## How often is StarTechnology updated?
-Updates are typically released as blocks of features are finished, and most updates come about every month or so. The current update was developed from September 24th to October 24th.
+Updates are typically released as blocks of features are finished, and most updates come about every month or so. The current update, Gamma, was developed from September 24th to October 24th.
 ## Where is the actual wiki stuff?
 Check the sidebar! If you need more information about something, it may be there. If your question isn't listed somewhere within this wiki, feel free to check out the official ST discord [here](https://discord.gg/numxrCgrCG).
